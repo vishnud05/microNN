@@ -1,0 +1,17 @@
+[project]
+name = "micronn"
+version = "0.1.0"
+description = "Custom implementation of PyTorch Neural Network"
+readme = "README.md"
+authors = [
+    { name = "vishnud05", email = "vishnu290511@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "graphviz>=0.21",
+    "numpy>=2.4.2",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
